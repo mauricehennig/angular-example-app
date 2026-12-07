@@ -7,6 +7,12 @@ export default defineConfig({
     timeout: 5000,
   },
   fullyParallel: true,
+  webServer: {
+    command: 'npx ng serve --configuration=localhost-es --port=4201',
+    url: 'http://localhost:4201/es/',
+    reuseExistingServer: !process.env['CI'],
+    timeout: 120_000,
+  },
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
     baseURL: process.env['BASE_URL'] ?? 'http://localhost:4200',

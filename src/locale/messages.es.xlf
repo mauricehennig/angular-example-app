@@ -501,6 +501,10 @@
         <source>Toggle theme</source>
         <target state="new">Cambiar tema</target>
       </trans-unit>
+      <trans-unit id="3428204039932102164" datatype="html">
+        <source>Back to top</source>
+        <target state="new">Volver arriba</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
